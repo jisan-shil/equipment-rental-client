@@ -72,3 +72,13 @@ body {
   background-color: var(--color-base-100);
   color: var(--color-base-content);
 }
+
+.theme-icon-sun {
+  display: none;
+}
+[data-theme="geardark"] .theme-icon-sun {
+  display: inline;
+}
+[data-theme="geardark"] .theme-icon-moon {
+  display: none;
+}
