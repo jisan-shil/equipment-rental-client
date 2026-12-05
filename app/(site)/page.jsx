@@ -1,7 +1,23 @@
+import Banner from "@/components/home/Banner";
+import FeaturedEquipment from "@/components/home/FeaturedEquipment";
+import Categories from "@/components/home/Categories";
+import WhyChooseUs from "@/components/home/WhyChooseUs";
+import HowItWorks from "@/components/home/HowItWorks";
+import Reviews from "@/components/home/Reviews";
+import Faq from "@/components/home/Faq";
+import OwnerCta from "@/components/home/OwnerCta";
+
 export default function Home() {
   return (
-    <div className="mx-auto max-w-7xl px-4 py-20">
-      <h1 className="text-4xl font-bold">Home page coming in the next step</h1>
-    </div>
+    <>
+      <Banner />
+      <FeaturedEquipment />
+      <Categories />
+      <WhyChooseUs />
+      <HowItWorks />
+      <Reviews />
+      <Faq />
+      <OwnerCta />
+    </>
   );
 }
