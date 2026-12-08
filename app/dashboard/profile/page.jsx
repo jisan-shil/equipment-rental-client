@@ -27,8 +27,8 @@ export default function ProfilePage() {
       setUploading(true);
       setImage(await uploadToImgbb(file));
       toast.success("Photo uploaded");
-    } catch {
-      toast.error("Photo upload failed");
+        } catch (err) {
+      toast.error(err.message);
     } finally {
       setUploading(false);
     }

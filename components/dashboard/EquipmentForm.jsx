@@ -24,8 +24,8 @@ export default function EquipmentForm({ initial, onSubmit, submitLabel }) {
       setUploading(true);
       setImage(await uploadToImgbb(file));
       toast.success("Image uploaded");
-    } catch {
-      toast.error("Image upload failed");
+      } catch (err) {
+      toast.error(err.message);
     } finally {
       setUploading(false);
     }

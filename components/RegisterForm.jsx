@@ -29,8 +29,8 @@ export default function RegisterForm() {
       setUploading(true);
       setPhoto(await uploadToImgbb(file));
       toast.success("Photo uploaded");
-    } catch {
-      toast.error("Photo upload failed");
+        } catch (err) {
+      toast.error(err.message);
     } finally {
       setUploading(false);
     }
