@@ -74,7 +74,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="border-t border-base-300 py-5 text-center text-sm opacity-70">
-        © {new Date().getFullYear()} GearHive. All rights reserved.
+                © 2026 GearHive. All rights reserved.
       </div>
     </footer>
   );
